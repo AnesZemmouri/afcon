@@ -38,7 +38,7 @@ This project trains a **Random Forest classifier** on AFCON match data to predic
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/afcon-predictor.git
+git clone https://github.com/AnesZemmouri/afcon.git
 cd afcon-predictor
 
 # Install dependencies using uv
